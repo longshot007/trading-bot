@@ -10,3 +10,5 @@
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-17T19:10:43.085398"}
 {"event": "RUN_START", "ts": "2026-12-17T19:28:09.700484"}
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-17T19:28:09.967777"}
+{"event": "RUN_START", "ts": "2026-12-17T22:30:36.885060"}
+{"event": "MARKET_CLOSED", "ts": "2026-12-17T22:30:37.124246"}
