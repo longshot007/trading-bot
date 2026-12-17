@@ -8,3 +8,5 @@
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-17T18:43:17.622570"}
 {"event": "RUN_START", "ts": "2026-12-17T19:10:42.833130"}
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-17T19:10:43.085398"}
+{"event": "RUN_START", "ts": "2026-12-17T19:28:09.700484"}
+{"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-17T19:28:09.967777"}
