@@ -2,3 +2,5 @@
 {"event": "MARKET_CLOSED", "ts": "2026-12-18T00:14:23.229000"}
 {"event": "RUN_START", "ts": "2026-12-18T18:17:09.333662"}
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-18T18:17:09.797353"}
+{"event": "RUN_START", "ts": "2026-12-18T18:28:49.037421"}
+{"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-18T18:28:49.449082"}
