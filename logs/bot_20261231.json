@@ -8,3 +8,5 @@
 {"event": "TRADING_WINDOW", "window": "WEAK_CLOSE", "ts": "2026-12-31T20:43:19.730572"}
 {"event": "RUN_START", "ts": "2026-12-31T20:58:59.702994"}
 {"event": "TRADING_WINDOW", "window": "EXITS_ONLY", "ts": "2026-12-31T20:59:00.600882"}
+{"event": "RUN_START", "ts": "2026-12-31T21:07:53.052177"}
+{"event": "MARKET_CLOSED", "ts": "2026-12-31T21:07:53.160818"}
